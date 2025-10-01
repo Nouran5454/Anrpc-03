@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+
+<body>
+
+    <h2>Old Prices:</h2>
+    <div id="old_prices_container"></div>
+
+    <h2>New Prices:</h2>
+    <div id="new_prices_container"></div>
+
+    <script>
+
+        const old_prices = [
+            15000, 14000, 90000, 140000, 25000, 65000, 350000, 170000, 60000
+        ];
+ function showOldPrice(price){
+
+old_prices_container.innerHTML+= `<p>${price.toString().toUpperCase()}</p>`;
+    }
+
+    console.log('-----------3--------')
+    function increasePrice(price){
+        return price*1.1
+    }
+
+    old_prices.forEach(showOldPrice);
+    const new_prices= old_prices.map(increasePrice);
+    function showNewPrice(price){
+
+     new_prices_container.innerHTML+= `<p>${price.toString().toUpperCase()}</p>`;
+    }
+
+    new_prices.forEach(showNewPrice);
+    </script>
+
+</body>
+
+</html>

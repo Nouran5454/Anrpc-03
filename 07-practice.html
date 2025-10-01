@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+
+<body>
+
+  <h2>Old Prices:</h2>
+    <div id="old_prices_container"></div>
+
+    <h2>New Prices:</h2>
+    <div id="new_prices_container"></div>
+
+
+    <script>
+
+        const prices = [
+            15000, 14000, 90000, 140000, 25000, 65000, 350000, 170000, 60000
+        ];
+
+        // createa a function called (isLow)
+        // checks if the price is under 50000
+
+        // create a new array (lowPrices)
+
+        function isLow(price){
+            if(price<50000){
+              return  true;
+            }
+            else{
+               return false;
+            }
+        }
+
+         const low_prices= prices.map( isLow);
+         console.log(low_prices)
+
+         const low_prices2= prices.filter( isLow);
+         console.log(low_prices2)
+        //  function showPrices(price){
+         //     new_prices_container.innerHTML+= `<p>${price.toString().toUpperCase()}</p>`;
+         // }
+// const x= low_prices.forEach(showPrices);
+
+    </script>
+</body>
+
+</html>
